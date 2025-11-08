@@ -1,0 +1,9 @@
+{
+  "database": {
+    "host": "172.20.70.162",
+    "port": 30865,
+    "database": "oge",
+    "username": "oge",
+    "password": "ypfamily608"
+  }
+}

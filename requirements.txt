@@ -1,0 +1,10 @@
+geopandas>=0.12.0
+pandas>=1.5.0
+sqlalchemy>=1.4.0
+psycopg2-binary>=2.9.0
+fiona>=1.8.0
+shapely>=1.8.0
+pyproj>=3.4.0
+numpy>=1.21.0 
+chardet>=4.0.0
+pytest>=6.0.0 

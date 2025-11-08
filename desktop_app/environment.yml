@@ -1,0 +1,19 @@
+name: oge-vector-import
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - fiona>=1.8.20
+  - shapely>=1.8.0
+  - pyproj>=3.0.0
+  - psycopg2>=2.8.6
+  - chardet>=4.0.0
+  - pytest>=6.0.0
+  - pip:
+    - PyQt6==6.5.0
+    - PyQt6-Qt6==6.5.0
+    - PyQt6-sip==13.5.1
+    - pyinstaller==5.13.0
+    - auto-py-to-exe==2.28.0 

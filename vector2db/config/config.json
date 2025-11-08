@@ -1,0 +1,13 @@
+{
+  "database": {
+    "host": "125.220.153.22",
+    "port": 30865,
+    "database": "oge",
+    "username": "oge",
+    "password": "ypfamily608"
+  },
+  "postgre": {
+    "host": "125.220.153.22",
+    "port": 30865
+  }
+}

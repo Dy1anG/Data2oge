@@ -1,0 +1,27 @@
+{
+  "product_table_config": {
+    "current_table": "new",
+    "tables": {
+      "old": {
+        "name": "oge_data_resource_product",
+        "catalog_id_field": "labelid",
+        "name_field": "name",
+        "status_field": "status",
+        "description_field": "description",
+        "create_time_field": "registertime",
+        "update_time_field": "updatetime",
+        "fields": ["*"]
+      },
+      "new": {
+        "name": "oge_data_product",
+        "catalog_id_field": "catalog_id",
+        "name_field": "name",
+        "status_field": "status",
+        "description_field": "description",
+        "create_time_field": "create_time",
+        "update_time_field": "update_time",
+        "fields": ["*"]
+      }
+    }
+  }
+}

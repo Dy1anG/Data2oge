@@ -1,0 +1,33 @@
+{
+  "crs_tolerance": {
+    "enabled": true,
+    "default_srid": 4326,
+    "fallback_strategy": "use_original",
+    "warning_level": "info",
+    "supported_crs_patterns": [
+      "EPSG:*",
+      "PROJ4:*",
+      "WKT:*",
+      "ESRI:*"
+    ],
+    "known_crs_mappings": {
+      "CGCS2000": "EPSG:4490",
+      "Beijing1954": "EPSG:4214",
+      "Xian1980": "EPSG:4610",
+      "WGS84": "EPSG:4326",
+      "WebMercator": "EPSG:3857"
+    },
+    "error_handling": {
+      "invalid_crs": "skip_with_warning",
+      "missing_crs": "use_default",
+      "conversion_failure": "use_original",
+      "unsupported_format": "skip_with_warning"
+    },
+    "logging": {
+      "log_warnings": true,
+      "log_errors": true,
+      "log_conversions": true,
+      "log_fallbacks": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "database": {
+    "正式144": {
+      "host": "172.20.70.144",
+      "port": 30865,
+      "database": "oge",
+      "username": "oge",
+      "password": "ypfamily608"
+    },
+    "测试162": {
+      "host": "172.20.70.162",
+      "port": 30865,
+      "database": "oge",
+      "username": "oge",
+      "password": "ypfamily608"
+    },
+    "测试穿透": {
+      "host": "111.37.195.111",
+      "port": 7021,
+      "database": "oge",
+      "username": "oge",
+      "password": "ypfamily608"
+    }
+  }
+}

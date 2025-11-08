@@ -1,0 +1,6 @@
+fiona>=1.8.20
+shapely>=1.8.0
+pyproj>=3.0.0
+psycopg2-binary>=2.8.6
+chardet>=4.0.0
+pytest>=6.0.0 

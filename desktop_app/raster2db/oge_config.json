@@ -1,0 +1,813 @@
+{
+    "product": {
+        "sentinel2_l1c": {
+            "metadata": {
+                "oge_metadata": {},
+                "oge_metadata2parse": {
+                    "PRODUCT_START_TIME": {
+                        "default": null,
+                        "oge_name": "phenomenon_time",
+                        "dtype": "timestamp"
+                    },
+                    "GENERATION_TIME": {
+                        "default": null,
+                        "oge_name": "result_time",
+                        "dtype": "timestamp"
+                    },
+                    "Cloud_Coverage_Assessment": {
+                        "default": null,
+                        "oge_name": "cover_cloud",
+                        "dtype": "number"
+                    }
+                },
+                "aux_metadata": [
+                    "PROCESSING_LEVEL",
+                    "SPACECRAFT_NAME",
+                    "PRODUCT_TYPE",
+                    "PRODUCT_URI",
+                    "IMAGE_FILE"
+                ]
+            },
+            "bands2oge": [
+                "B02.jp2",
+                "B03.jp2",
+                "B04.jp2",
+                "B08.jp2",
+                "B06.jp2",
+                "B07.jp2",
+                "B05.jp2",
+                "B8A.jp2",
+                "B09.jp2",
+                "B10.jp2",
+                "B11.jp2",
+                "B12.jp2",
+                "B01.jp2"
+            ],
+            "search_depth": 2,
+            "search_extensions": [
+                "MTD_MSIL1C.xml",
+                ".zip"
+            ],
+            "search_inclusions": [
+                "MSIL1C"
+            ],
+            "object_dir": "Sentinel2/L1C",
+            "product_key": 4
+        },
+        "sentinel2_l2a": {
+            "metadata": {
+                "oge_metadata": {},
+                "oge_metadata2parse": {
+                    "PRODUCT_START_TIME": {
+                        "default": null,
+                        "oge_name": "phenomenon_time",
+                        "dtype": "timestamp"
+                    },
+                    "GENERATION_TIME": {
+                        "default": null,
+                        "oge_name": "result_time",
+                        "dtype": "timestamp"
+                    },
+                    "Cloud_Coverage_Assessment": {
+                        "default": null,
+                        "oge_name": "cover_cloud",
+                        "dtype": "number"
+                    }
+                },
+                "aux_metadata": [
+                    "PROCESSING_LEVEL",
+                    "SPACECRAFT_NAME",
+                    "PRODUCT_TYPE",
+                    "PRODUCT_URI",
+                    "IMAGE_FILE"
+                ]
+            },
+            "bands2oge": [
+                "B02_10m.jp2",
+                "B03_10m.jp2",
+                "B04_10m.jp2",
+                "B08_10m.jp2",
+                "B05_20m.jp2",
+                "B06_20m.jp2",
+                "B07_20m.jp2",
+                "B8A_20m.jp2",
+                "B11_20m.jp2",
+                "B12_20m.jp2",
+                "B01_60m.jp2",
+                "B09_60m.jp2"
+            ],
+            "search_depth": 2,
+            "search_extensions": [
+                "MTD_MSIL2A.xml",
+                ".zip"
+            ],
+            "search_inclusions": [
+                "MSIL2A"
+            ],
+            "object_dir": "Sentinel2/L2A",
+            "product_key": 9999
+        },
+        "landsat8_c2_l1": {
+            "metadata": {
+                "oge_metadata": {},
+                "oge_metadata2parse": {
+                    "DATE_PRODUCT_GENERATED": {
+                        "default": null,
+                        "oge_name": "result_time",
+                        "dtype": "timestamp"
+                    },
+                    "DATE_ACQUIRED": {
+                        "default": null,
+                        "oge_name": "phenomenon_time",
+                        "dtype": "timestamp"
+                    },
+                    "CLOUD_COVER": {
+                        "default": null,
+                        "oge_name": "cover_cloud",
+                        "dtype": "number"
+                    }
+                },
+                "aux_metadata": [
+                    "LANDSAT_PRODUCT_ID",
+                    "PROCESSING_LEVEL",
+                    "COLLECTION_NUMBER",
+                    "COLLECTION_CATEGORY",
+                    "SPACECRAFT_ID",
+                    "WRS_PATH",
+                    "WRS_ROW",
+                    "DATE_ACQUIRED",
+                    "SCENE_CENTER_TIME"
+                ]
+            },
+            "bands2oge": [
+                "B1.TIF",
+                "B2.TIF",
+                "B3.TIF",
+                "B4.TIF",
+                "B5.TIF",
+                "B6.TIF",
+                "B7.TIF",
+                "B8.TIF",
+                "B9.TIF",
+                "B10.TIF",
+                "B11.TIF"
+            ],
+            "quickview": {
+                "rgb_bands": [
+                    "B4.TIF",
+                    "B3.TIF",
+                    "B2.TIF"
+                ],
+                "min": null,
+                "max": null
+            },
+            "search_depth": 2,
+            "search_extensions": [
+                "02_T1_MTL.xml",
+                "02_T2_MTL.xml",
+                "02_T1.tar",
+                "02_T2.tar"
+            ],
+            "search_inclusions": [
+                "LC08_L1"
+            ],
+            "object_dir": "Landsat",
+            "product_key": 453
+        },
+        "landsat8_c2_l2": {
+            "metadata": {
+                "oge_metadata": {},
+                "oge_metadata2parse": {
+                    "DATE_PRODUCT_GENERATED": {
+                        "default": null,
+                        "oge_name": "result_time",
+                        "dtype": "timestamp"
+                    },
+                    "DATE_ACQUIRED": {
+                        "default": null,
+                        "oge_name": "phenomenon_time",
+                        "dtype": "timestamp"
+                    },
+                    "CLOUD_COVER": {
+                        "default": null,
+                        "oge_name": "cover_cloud",
+                        "dtype": "number"
+                    }
+                },
+                "aux_metadata": [
+                    "LANDSAT_PRODUCT_ID",
+                    "PROCESSING_LEVEL",
+                    "COLLECTION_NUMBER",
+                    "COLLECTION_CATEGORY",
+                    "SPACECRAFT_ID",
+                    "WRS_PATH",
+                    "WRS_ROW",
+                    "DATE_ACQUIRED",
+                    "SCENE_CENTER_TIME"
+                ]
+            },
+            "bands2oge": [
+                "B1.TIF",
+                "B2.TIF",
+                "B3.TIF",
+                "B4.TIF",
+                "B5.TIF",
+                "B6.TIF",
+                "B7.TIF",
+                "B10.TIF"
+            ],
+            "quickview": {
+                "rgb_bands": [
+                    "B4.TIF",
+                    "B3.TIF",
+                    "B2.TIF"
+                ],
+                "min": null,
+                "max": null
+            },
+            "search_depth": 2,
+            "search_extensions": [
+                "02_T1_MTL.xml",
+                "02_T2_MTL.xml",
+                "02_T2.tar",
+                "02_T1.tar"
+            ],
+            "search_inclusions": [
+                "LC08_L2"
+            ],
+            "object_dir": "Landsat",
+            "product_key": 455
+        },
+        "landsat9_c2_l1": {
+            "metadata": {
+                "oge_metadata": {},
+                "oge_metadata2parse": {
+                    "DATE_PRODUCT_GENERATED": {
+                        "default": null,
+                        "oge_name": "result_time",
+                        "dtype": "timestamp"
+                    },
+                    "DATE_ACQUIRED": {
+                        "default": null,
+                        "oge_name": "phenomenon_time",
+                        "dtype": "timestamp"
+                    },
+                    "CLOUD_COVER": {
+                        "default": null,
+                        "oge_name": "cover_cloud",
+                        "dtype": "number"
+                    }
+                },
+                "aux_metadata": [
+                    "LANDSAT_PRODUCT_ID",
+                    "PROCESSING_LEVEL",
+                    "COLLECTION_NUMBER",
+                    "COLLECTION_CATEGORY",
+                    "SPACECRAFT_ID",
+                    "WRS_PATH",
+                    "WRS_ROW",
+                    "DATE_ACQUIRED",
+                    "SCENE_CENTER_TIME"
+                ]
+            },
+            "bands2oge": [
+                "B1.TIF",
+                "B2.TIF",
+                "B3.TIF",
+                "B4.TIF",
+                "B5.TIF",
+                "B6.TIF",
+                "B7.TIF",
+                "B8.TIF",
+                "B9.TIF",
+                "B10.TIF",
+                "B11.TIF"
+            ],
+            "quickview": {
+                "rgb_bands": [
+                    "B4.TIF",
+                    "B3.TIF",
+                    "B2.TIF"
+                ],
+                "min": null,
+                "max": null
+            },
+            "search_depth": 2,
+            "search_extensions": [
+                "02_T1_MTL.xml",
+                "02_T2_MTL.xml",
+                "02_T1.tar",
+                "02_T2.tar"
+            ],
+            "search_inclusions": [
+                "LC09_L1"
+            ],
+            "object_dir": "Landsat",
+            "product_key": 454
+        },
+        "landsat9_c2_l2": {
+            "metadata": {
+                "oge_metadata": {},
+                "oge_metadata2parse": {
+                    "DATE_PRODUCT_GENERATED": {
+                        "default": null,
+                        "oge_name": "result_time",
+                        "dtype": "timestamp"
+                    },
+                    "DATE_ACQUIRED": {
+                        "default": null,
+                        "oge_name": "phenomenon_time",
+                        "dtype": "timestamp"
+                    },
+                    "CLOUD_COVER": {
+                        "default": null,
+                        "oge_name": "cover_cloud",
+                        "dtype": "number"
+                    }
+                },
+                "aux_metadata": [
+                    "LANDSAT_PRODUCT_ID",
+                    "PROCESSING_LEVEL",
+                    "COLLECTION_NUMBER",
+                    "COLLECTION_CATEGORY",
+                    "SPACECRAFT_ID",
+                    "WRS_PATH",
+                    "WRS_ROW",
+                    "DATE_ACQUIRED",
+                    "SCENE_CENTER_TIME"
+                ]
+            },
+            "bands2oge": [
+                "B1.TIF",
+                "B2.TIF",
+                "B3.TIF",
+                "B4.TIF",
+                "B5.TIF",
+                "B6.TIF",
+                "B7.TIF",
+                "B10.TIF"
+            ],
+            "quickview": {
+                "rgb_bands": [
+                    "B4.TIF",
+                    "B3.TIF",
+                    "B2.TIF"
+                ],
+                "min": null,
+                "max": null
+            },
+            "search_depth": 2,
+            "search_extensions": [
+                "02_T1_MTL.xml",
+                "02_T2_MTL.xml",
+                "02_T1.tar",
+                "02_T2.tar"
+            ],
+            "search_inclusions": [
+                "LC09_L2"
+            ],
+            "object_dir": "Landsat",
+            "product_key": 456
+        },
+        "user-defined": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    1,
+                    2,
+                    3
+                ],
+                "min": [
+                    0,
+                    0,
+                    0
+                ],
+                "max": [
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF"
+            ],
+            "object_dir": "Test",
+            "product_key": null
+        },
+        "dem": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    1
+                ],
+                "min": null,
+                "max": null
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF",
+                ".hgt"
+            ],
+            "object_dir": "Test/DEM",
+            "product_key": 475
+        },
+        "uav_dom": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    1,
+                    2,
+                    3
+                ],
+                "min": [
+                    0,
+                    0,
+                    0
+                ],
+                "max": [
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF"
+            ],
+            "object_dir": "Test/DOM",
+            "product_key": 475
+        },
+        "mosaic": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    1,
+                    2,
+                    3
+                ],
+                "min": [
+                    0,
+                    0,
+                    0
+                ],
+                "max": [
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF"
+            ],
+            "object_dir": "Han/Test",
+            "product_key": 713
+        },
+        "bands3_08m": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    1,
+                    2,
+                    3
+                ],
+                "min": [
+                    0,
+                    0,
+                    0
+                ],
+                "max": [
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF"
+            ],
+            "search_inclusions": [
+                "GF2",
+                "gf2"
+            ],
+            "object_dir": "Satellite/3bands_0.8m",
+            "product_key": null
+        },
+        "bands4_08m": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    3,
+                    2,
+                    1
+                ],
+                "min": [
+                    0,
+                    0,
+                    0
+                ],
+                "max": [
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF"
+            ],
+            "search_inclusions": [
+                "GF2",
+                "gf2"
+            ],
+            "object_dir": "Satellite/4bands_0.8m",
+            "product_key": null
+        },
+        "bands3_2m": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    1,
+                    2,
+                    3
+                ],
+                "min": [
+                    0,
+                    0,
+                    0
+                ],
+                "max": [
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF"
+            ],
+            "search_exclusions": [
+                "GF2",
+                "gf2"
+            ],
+            "object_dir": "Satellite/3bands_2m",
+            "product_key": null
+        },
+        "bands4_2m": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    3,
+                    2,
+                    1
+                ],
+                "min": [
+                    0,
+                    0,
+                    0
+                ],
+                "max": [
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF"
+            ],
+            "search_exclusions": [
+                "GF2",
+                "gf2"
+            ],
+            "object_dir": "Satellite/4bands_2m",
+            "product_key": null
+        },
+        "s2_monthly": {
+            "metadata": {
+                "oge_metadata": {
+                    "phenomenon_time": null,
+                    "result_time": null,
+                    "cover_cloud": 0,
+                    "create_by": "admin",
+                    "update_by": "admin"
+                },
+                "aux_metadata": null
+            },
+            "bands2oge": null,
+            "quickview": {
+                "rgb_bands": [
+                    3,
+                    2,
+                    1
+                ],
+                "min": [
+                    0,
+                    0,
+                    0
+                ],
+                "max": [
+                    3000,
+                    3000,
+                    3000
+                ]
+            },
+            "search_depth": null,
+            "search_extensions": [
+                ".tif",
+                ".tiff",
+                ".TIF",
+                ".TIFF"
+            ],
+            "object_dir": "Sentinel/Sentinel2/Monthly",
+            "product_key": 624
+        }
+    },
+    "minio": {
+        "local": {
+            "server_host": "127.0.0.1:9000",
+            "access_key": "minioadmin",
+            "secret_key": "minioadmin",
+            "bucket_name": "ogebos",
+            "describe": "Haiyang Local"
+        },
+        "Jinan": {
+            "server_host": "172.20.70.143:9006",
+            "access_key": "oge",
+            "secret_key": "ypfamily608",
+            "bucket_name": "ogebos",
+            "describe": "Jinan Local"
+        }
+    },
+    "bos": {
+        "oge-public": {
+            "access_key_id": "abc",
+            "secret_access_key": "def",
+            "server_host": "bj.bos.com",
+            "bucket_name": "hantestuploadanddownload"
+        }
+    },
+    "postgre": {
+        "Jinan-public": {
+            "db_host": "111.37.195.111",
+            "db_port": 7021,
+            "db_user": "oge",
+            "db_password": "ypfamily608",
+            "describe": "Jian Public"
+        },
+        "Jinan": {
+            "db_host": "172.20.70.144",
+            "db_port": 30865,
+            "db_user": "oge",
+            "db_password": "ypfamily608",
+            "describe": "Jinan Local"
+        },
+        "Jinan-test": {
+            "db_host": "172.20.70.162",
+            "db_port": 30865,
+            "db_user": "oge",
+            "db_password": "ypfamily608",
+            "describe": "Jinan Test"
+        },
+        "OGE-Public": {
+            "db_host": "111.37.195.68",
+            "db_port": 30866,
+            "db_user": "oge",
+            "db_password": "ypfamily608",
+            "describe": "OGE Public"
+        },
+        "local-test": {
+            "db_host": "125.220.153.22",
+            "db_port": 30866,
+            "db_user": "oge",
+            "db_password": "ypfamily608",
+            "describe": "Local Test"
+        }
+    },
+    "basic": {
+        "root_dir": "D:\\rsdata\\mosaic\\d2",
+        "product": "uav_dom",
+        "tmp_dir": "D:/tmp",
+        "clear_tmp": true,
+        "overwrite": true,
+        "n_works": null,
+        "pallralize": true,
+        "log_status": true,
+        "postgre": "local-test",
+        "dbname": "minio",
+        "minio": "local",
+        "bos": null,
+        "obs": null,
+        "limit": null,
+        "split_bigtiff": false,
+        "bigtiff": {
+            "bigtiff_split_size": 40000,
+            "min_nzeros": 3
+        }
+    }
+}
